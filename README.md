@@ -49,3 +49,31 @@ streamlit run app.py
 ## 🔒 セキュリティ・運用上の注意 / Security & Operational Notes
 - 本リポジトリではローカルDB（`*.db`）や秘密鍵を Git 管理対象から除外しています。
 - 外部為替APIに接続できない環境では、安全なフォールバックレートを用いて計算を継続します。
+## 🖼️ 画面イメージ / Screenshots
+
+![Screen 01](assets/screen_01.png)
+![Screen 02](assets/screen_02.png)
+![Screen 03](assets/screen_03.png)
+![Screen 04](assets/screen_04.png)
+![Screen 05](assets/screen_05.png)
+![Screen 06](assets/screen_06.png)
+![Screen 07](assets/screen_07.png)
+![Screen 08](assets/screen_08.png)
+![Screen 09](assets/screen_09.png)
+
+## 🚀 セットアップと起動方法 / Setup & Run
+
+```bash
+git clone https://github.com/ttc2550sr0002-debug/multilingual-receipt-splitter-savings.git
+cd multilingual-receipt-splitter-savings
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+### サイドバー設定 / Sidebar Configuration
+- **Endpoint / API Key / API Version / Model Name**: ご自身の Azure OpenAI 認証情報を入力してください。
+- **Members**: カンマ区切りで割り勘対象メンバーを入力します。
+
+## 🔒 セキュリティ・運用上の注意 / Security & Operational Notes
+- 本リポジトリではローカルDB（`*.db`）や秘密鍵を Git 管理対象から除外しています。
+- 外部為替APIに接続できない環境では、安全なフォールバックレートを用いて計算を継続します。
