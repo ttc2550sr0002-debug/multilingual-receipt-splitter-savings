@@ -36,7 +36,7 @@ A multi-language (JA / EN / VI) Streamlit application combining AI-assisted rece
 ## 🚀 セットアップと起動方法 / Setup & Run
 
 ```bash
-git clone [https://github.com/ttc2550sr0002-debug/multilingual-receipt-splitter-savings.git](https://github.com/ttc2550sr0002-debug/multilingual-receipt-splitter-savings.git)
+git clone https://github.com/ttc2550sr0002-debug/multilingual-receipt-splitter-savings.git
 cd multilingual-receipt-splitter-savings
 pip install -r requirements.txt
 streamlit run app.py
